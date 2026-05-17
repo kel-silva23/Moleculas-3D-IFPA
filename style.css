@@ -1,0 +1,95 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #0f172a;
+  color: white;
+}
+
+#viewer {
+  width: 500px;
+  height: 400px;
+  margin: 20px auto;
+  border: 2px solid white;
+  position: relative;
+  overflow: hidden;
+}
+
+.topo {
+  text-align: left;
+  padding: 10px;
+  background-color: #020617;
+}
+caracteres{
+  text-align:center;
+  padding: 10px;
+  background-color: #020617;
+}
+
+h3 {
+   text-align: left;
+  padding: 10px;
+  background-color: #020617;
+
+}
+ h5{ 
+  text-align: left;
+  padding: 10px;
+  background-color: #020617;
+ }
+
+.topo input {
+  padding: 8px;
+  width: 900px;
+}
+
+.topo button {
+  padding: 8px;
+  margin-left: 5px;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* MENU LATERAL */
+.menu {
+  width: 200px;
+  background-color: #020617;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  align-items: stretch; /* garante largura correta */
+}
+
+.menu button {
+  padding: 10px;
+  border: none;
+  background-color: #1e293b;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  height: auto; /* 👈 evita esticar */
+  flex: 0;      /* 👈 NÃO deixa crescer */
+}
+
+.menu button:hover {
+  background-color: #334155;
+}
+
+/* ÁREA 3D */
+#viewer {
+  flex: 1;
+  height: 90%;
+  border-left: 2px solid white;
+}
+
+.menu .reset {
+  background-color: #dc2626;
+}
+
+.menu .reset:hover {
+  background-color: #b91c1c;
+}

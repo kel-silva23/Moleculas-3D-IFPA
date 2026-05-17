@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Moléculas 3D-IFPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Visualizador de Moléculas</h1>
+  <h2>🌿plantas medicinais do Pará🌿</h2>
+ 
+  <div class="topo">
+  <input type="text" id="inputPlanta" placeholder="Digite a planta que deseja vizualizar...">
+  <button onclick="buscarPlanta()">Buscar</button> 
+</div>
+
+  <div class="caracteres">
+  <h3 id="nomePlanta"></h3>
+  <h5 id="Caracteristicas"></h5>
+  <h4 id="nomeMolecula"></h4>
+   <div id="botoesMoleculas"></div>
+</div>
+
+  <div class="container">
+
+  <!-- MENU LATERAL -->
+  <div class="menu">
+    <h2>Átomos 🧪</h2>
+
+    <button onclick="adicionarAtomo('C')">Carbono</button>
+    <button onclick="adicionarAtomo('O')">Oxigênio</button>
+    <button onclick="adicionarAtomo('H')">Hidrogênio</button>
+    <button onclick="adicionarAtomo('N')">Nitrogênio</button>
+    <button onclick="adicionarAtomo('Cl')">Cloro</button>
+    <button onclick="adicionarAtomo('Na')">Sódio</button>
+    <button onclick="adicionarAtomo('Ca')">Cálcio</button>
+    <button class="reset" onclick="limparTudo()">Limpar Molécula</button>
+    <p id="infoAtomo"></p>
+  </div>
+ 
+
+  <!-- ÁREA 3D -->
+  <div id="viewer"></div>
+
+</div>
+
+  <!-- Biblioteca 3Dmol -->
+  <script src="https://3dmol.csb.pitt.edu/build/3Dmol-min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
